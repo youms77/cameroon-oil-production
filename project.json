@@ -1,0 +1,53 @@
+{
+  "id": "cameroon-oil-production",
+  "type": "academic",
+  "title": {
+    "fr": "Prix du pétrole et production industrielle au Cameroun",
+    "en": "Oil price and industrial production in Cameroon"
+  },
+  "summary": {
+    "fr": "Effet du prix du pétrole sur la production industrielle du Cameroun, étudié par SARIMA et VAR.",
+    "en": "Effect of the oil price on Cameroon's industrial production, studied with SARIMA and VAR models."
+  },
+  "description": {
+    "fr": [
+      "Le prix du pétrole agit-il sur la production industrielle du Cameroun, à la fois producteur et consommateur de brut, et cet effet passe-t-il par les prix ou par le crédit ? La production trimestrielle de 2000 à 2021 est modélisée par un SARIMA, puis replacée de 2000 à 2020 dans un VAR à quatre variables.",
+      "Deux ans après une hausse de 10 % du baril, la production s'écarte de 0,10 % de son niveau initial (intervalle à 90 % de -0,67 à 0,92 %). Aucun effet durable ni aucune transmission par les prix ou le crédit ne sont détectés ; un effet modeste, inférieur à 2 %, ne peut toutefois pas être exclu."
+    ],
+    "en": [
+      "Does the oil price move industrial production in Cameroon, which both produces and consumes crude, and does the effect run through consumer prices or credit? Quarterly production from 2000 to 2021 is modelled with a SARIMA, then placed in a four-variable VAR over 2000 to 2020.",
+      "Two years after a 10% rise in the oil price, production is 0.10% away from its initial level (90% interval from -0.67 to 0.92%). No lasting effect and no transmission through prices or credit are detected, although a modest effect below 2% cannot be ruled out."
+    ]
+  },
+  "methods": [
+    "SARIMA",
+    "VAR",
+    "Impulse responses"
+  ],
+  "tools": [
+    "R",
+    "LaTeX"
+  ],
+  "date": "2026",
+  "authors": [
+    "YOUMBI BILLONG Joël"
+  ],
+  "role": {
+    "fr": "Projet académique individuel.",
+    "en": "Individual academic project."
+  },
+  "languages": {
+    "report": [
+      "fr"
+    ],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/cameroon-oil-production",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/cameroon-oil-production/blob/main/rapport_fr.pdf",
+    "report_en": null
+  },
+  "cover": null,
+  "status": "finished"
+}
